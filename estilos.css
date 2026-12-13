@@ -1,12 +1,12 @@
 /* Geral */
-Body {
+body {
     font-family: Roboto, sans-serif;
 }
 .row {
     margin: 0px;
 }
 .container {
-    padding: 70px, 0px;
+    padding: 70px 0;
 }
 p, li {
     color: #444;
@@ -32,4 +32,7 @@ header, .navbar {
 }
 #navbar-links a {
     color: #fff;
+}
+.navbar-expand-lg .navbar-nav .nav-link {
+	padding: 1rem .8rem;
 }
